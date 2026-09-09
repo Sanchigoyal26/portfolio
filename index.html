@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanchi Goyal — Portfolio</title>
+<meta name="description" content="Sanchi Goyal — CS undergraduate at UPES Dehradun. Competitive coding, AI/ML, and software engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav">
+  <nav class="nav-pill glass">
+    <a href="#top" class="logo">
+      <span class="logo-photo">
+        <img src="assets/profile.jpg" alt="Sanchi Goyal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="logo-fallback">SG</span>
+      </span>
+      <span class="logo-name">Sanchi Goyal</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:sanchigoyal282@gmail.com" class="btn btn-glass nav-cta">Say hi</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg id="iconMenu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="iconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </nav>
+  <ul class="nav-links-mobile" id="mobileMenu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="assets/hero-loop.mp4" type="video/mp4">
+  </video>
+  <div class="hero-fade"></div>
+  <div class="hero-content">
+    <p class="hero-kicker">B.Tech CS · UPES Dehradun · Batch of 2029</p>
+    <h1 class="hero-title">Sanchi Goyal</h1>
+    <p class="hero-sub">Second-year computer science student working toward software engineering — currently living somewhere between competitive programming, machine learning models, and the occasional 3D render.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-solid">See my work</a>
+      <a href="mailto:sanchigoyal282@gmail.com" class="btn btn-outline">Email me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-inner about-grid">
+    <div class="about-photo-col">
+      <div class="about-photo">
+        <img src="assets/profile.jpg" alt="Sanchi Goyal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <span class="about-photo-fallback">Add your photo<br><span>assets/profile.jpg</span></span>
+      </div>
+    </div>
+    <div class="about-text-col">
+      <h2 class="section-title">About</h2>
+      <p class="about-bio">
+        I'm a second-year Computer Science student at UPES, Dehradun, with a core specialization in CS.
+        Most of my time goes into competitive coding and building small machine learning models, but I've
+        also spent a fair bit of it in 3D art tools — mainly because I like understanding how things are
+        put together, on screen or off it. Long term, I'm aiming for a software engineering role where I
+        can build things that are both technically solid and genuinely useful.
+      </p>
+
+      <h3 class="about-subhead">Skills</h3>
+      <div class="tag-row">
+        <span class="tag">Competitive Coding</span>
+        <span class="tag">AI / ML Models</span>
+        <span class="tag">Data Structures &amp; Algorithms</span>
+      </div>
+
+      <h3 class="about-subhead">Languages &amp; tools</h3>
+      <div class="tag-row">
+        <span class="tag tag-mono">C / C++</span>
+        <span class="tag tag-mono">Python</span>
+        <span class="tag tag-mono">HTML</span>
+        <span class="tag tag-mono">CSS</span>
+        <span class="tag tag-mono">JavaScript</span>
+      </div>
+
+      <h3 class="about-subhead">Coursework</h3>
+      <div class="tag-row">
+        <span class="tag tag-outline">Data Structures &amp; Algorithms</span>
+        <span class="tag tag-outline">Object-Oriented Programming</span>
+        <span class="tag tag-outline">Operating Systems</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects" id="projects">
+  <div class="section-inner">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-lead">A few things I've built, mostly out of wanting to see if I could.</p>
+
+    <div class="project-list">
+
+      <!-- Project 1: GSA Visualizer (flagship) -->
+      <article class="project-card project-card-featured">
+        <div class="project-card-main">
+          <p class="project-eyebrow">Major project · Python</p>
+          <h3 class="project-title">Global Alliances &amp; Sanctions Visualizer</h3>
+          <p class="project-desc">
+            An interactive desktop tool for exploring how countries are connected to each other through
+            alliances and sanctions. You pick a country from a dropdown and it pulls every relationship
+            involving that country, showing the raw records in a table alongside two generated visuals:
+            a force-directed network graph (built with NetworkX) mapping who's linked to whom, and a
+            world map plotting the same relationships geographically — sanctions in red, alliances in blue.
+            The whole thing runs on a Tkinter interface wrapped around a Pandas dataset of bilateral
+            relationships, with Plotly handling the rendering for both graphs so they stay fully
+            interactive: zoomable, hoverable, and exportable on their own.
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">Python</span>
+            <span class="tag tag-mono">Pandas</span>
+            <span class="tag tag-mono">NetworkX</span>
+            <span class="tag tag-mono">Plotly</span>
+            <span class="tag tag-mono">Tkinter</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sanchigoyal26" class="project-link" target="_blank" rel="noopener">View source on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-row">
+        <!-- Project 2: To-Do List -->
+        <article class="project-card">
+          <p class="project-eyebrow">Web app</p>
+          <h3 class="project-title">To-Do List</h3>
+          <p class="project-desc">
+            A clean, no-frills task manager for adding, checking off, and clearing daily to-dos —
+            built to nail the fundamentals of DOM manipulation and local state before moving on to
+            heavier projects.
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">HTML</span>
+            <span class="tag tag-mono">CSS</span>
+            <span class="tag tag-mono">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sanchigoyal26" class="project-link" target="_blank" rel="noopener">View source on GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Project 3: Cat-Dog Classifier -->
+        <article class="project-card">
+          <p class="project-eyebrow">AI/ML project</p>
+          <h3 class="project-title">Cat–Dog–Other Image Classifier</h3>
+          <p class="project-desc">
+            A classical machine learning pipeline that sorts images into dog, cat, or "not an animal."
+            Images are grayscaled, resized to 64×64, and flattened into 4096-length feature vectors,
+            then classified with a trained Support Vector Machine — all wrapped in a Tkinter GUI for
+            real-time predictions on new uploads.
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">Python</span>
+            <span class="tag tag-mono">scikit-learn</span>
+            <span class="tag tag-mono">NumPy</span>
+            <span class="tag tag-mono">Pillow</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Sanchigoyal26" class="project-link" target="_blank" rel="noopener">View source on GitHub →</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="section-inner contact-inner">
+    <h2 class="section-title">Get in touch</h2>
+    <p class="section-lead">Open to internship opportunities, collaborations, or just talking through an interesting problem.</p>
+    <div class="contact-links">
+      <a href="mailto:sanchigoyal282@gmail.com" class="contact-link">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">sanchigoyal282@gmail.com</span>
+      </a>
+      <a href="https://github.com/Sanchigoyal26" class="contact-link" target="_blank" rel="noopener">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/Sanchigoyal26</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <p class="footer-copy">© <span id="year"></span> Sanchi Goyal. Built with HTML, CSS &amp; JavaScript.</p>
+    <a href="documentation.md" download class="btn btn-outline footer-download">Download documentation</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
