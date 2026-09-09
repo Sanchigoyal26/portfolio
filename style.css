@@ -20,7 +20,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--bg) url("assets/ambient-glow.jpg") center/cover fixed no-repeat;
   color: var(--text);
   font-family: var(--font-body);
   line-height: 1.6;
